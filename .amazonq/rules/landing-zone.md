@@ -1,0 +1,1 @@
+Create a detail guildline for Landing zone in practice on AWS
